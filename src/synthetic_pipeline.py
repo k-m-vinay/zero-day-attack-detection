@@ -15,6 +15,7 @@ from typing import Any
 import joblib
 import numpy as np
 import pandas as pd
+import sklearn
 from sklearn.ensemble import IsolationForest
 from sklearn.metrics import (
     average_precision_score,
@@ -294,6 +295,7 @@ def run_synthetic_experiment(save_outputs: bool = True) -> tuple[SyntheticBundle
 
         joblib.dump(
             {
+                "sklearn_version": sklearn.__version__,
                 "scaler": bundle.scaler,
                 "iso_forest": bundle.iso_forest,
                 "oc_svm": bundle.oc_svm,
@@ -327,24 +329,31 @@ def run_synthetic_experiment(save_outputs: bool = True) -> tuple[SyntheticBundle
 
 
 def load_or_build_bundle() -> tuple[SyntheticBundle, dict[str, Any], pd.DataFrame]:
-    """Load saved synthetic artifacts if present, otherwise generate and save them."""
+    """Load saved synthetic artifacts if compatible, otherwise rebuild natively."""
     bundle_path = os.path.join(MODELS_DIR, "synthetic_bundle.joblib")
     exp_path = os.path.join(RESULTS_DIR, "synthetic_experiment.json")
     alerts_path = os.path.join(RESULTS_DIR, "synthetic_alerts.csv")
 
     if os.path.exists(bundle_path) and os.path.exists(exp_path) and os.path.exists(alerts_path):
-        raw_bundle = joblib.load(bundle_path)
-        bundle = (
-            SyntheticBundle(**raw_bundle)
-            if isinstance(raw_bundle, dict)
-            else raw_bundle
-        )
-        with open(exp_path) as f:
-            experiment = json.load(f)
-        alerts_df = pd.read_csv(alerts_path)
-        return bundle, experiment, alerts_df
+        try:
+            raw_bundle = joblib.load(bundle_path)
+            if isinstance(raw_bundle, dict):
+                if raw_bundle.get("sklearn_version") == sklearn.__version__:
+                    bundle_fields = {
+                        k: v for k, v in raw_bundle.items() if k != "sklearn_version"
+                    }
+                    bundle = SyntheticBundle(**bundle_fields)
+                    with open(exp_path) as f:
+                        experiment = json.load(f)
+                    alerts_df = pd.read_csv(alerts_path)
+                    return bundle, experiment, alerts_df
+        except Exception:
+            pass
 
-    return run_synthetic_experiment(save_outputs=True)
+    try:
+        return run_synthetic_experiment(save_outputs=True)
+    except OSError:
+        return run_synthetic_experiment(save_outputs=False)
 
 
 def score_uploaded_csv(
