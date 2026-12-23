@@ -2,10 +2,7 @@ streamlit>=1.40.0
 pandas>=2.2.0
 numpy>=1.26.0
 plotly>=5.24.0
-tensorflow>=2.16.0
+tensorflow-cpu>=2.16.0; sys_platform == "linux"
+tensorflow>=2.16.0; sys_platform != "linux"
 scikit-learn>=1.5.0
 joblib>=1.4.0
-xgboost>=2.1.0
-lightgbm>=4.5.0
-matplotlib>=3.9.0
-seaborn>=0.13.0

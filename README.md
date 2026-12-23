@@ -1,13 +1,3 @@
----
-title: Zero-Day Attack Detection
-emoji: 🛡️
-colorFrom: blue
-colorTo: red
-sdk: docker
-app_port: 8501
-pinned: false
----
-
 # Zero-Day Attack Detection (CIC-IDS2017)
 
 Autoencoder-based network intrusion & anomaly detection dashboard built with Streamlit, TensorFlow/Keras, and Plotly, alongside supervised classifier baselines (Random Forest, XGBoost, LightGBM).
@@ -15,9 +5,16 @@ Autoencoder-based network intrusion & anomaly detection dashboard built with Str
 ## Run Locally
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 streamlit run dashboard/app.py
 ```
+
+## Deploy to Streamlit Community Cloud (Free)
+
+1. Push this repository to GitHub.
+2. Open [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, and click **New app**.
+3. Select your repository, branch `main`, and set **Main file path** to `dashboard/app.py`.
+4. Click **Deploy**.
 
 ## Features
 
