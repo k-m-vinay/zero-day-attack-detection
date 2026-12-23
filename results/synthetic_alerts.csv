@@ -1,0 +1,203 @@
+Flow,Risk,Score,Test profile,Duration (ms),Packets,Bytes per packet,Interarrival (ms),Inbound share
+F-0722,High,1.0,Sparse-flow profile,54.3,4,599.9,13.89,0.684
+F-0734,High,1.0,Sparse-flow profile,34.2,4,520.0,10.32,0.758
+F-0749,High,1.0,Sparse-flow profile,51.0,6,516.0,7.47,0.708
+F-0776,High,1.0,Sparse-flow profile,79.5,13,233.2,6.85,0.751
+F-0786,High,1.0,Sparse-flow profile,65.4,7,219.9,10.77,0.425
+F-0794,High,1.0,Sparse-flow profile,79.7,7,768.9,12.32,0.631
+F-0795,High,1.0,Sparse-flow profile,276.7,18,423.1,15.52,0.402
+F-0803,High,1.0,Sparse-flow profile,129.2,7,300.0,16.42,0.743
+F-0808,High,1.0,Sparse-flow profile,89.5,13,435.0,7.1,0.289
+F-0809,High,1.0,Sparse-flow profile,119.6,9,414.9,11.35,0.715
+F-0811,High,1.0,Sparse-flow profile,40.4,5,428.9,10.39,0.686
+F-0815,High,1.0,Sparse-flow profile,63.4,7,704.0,8.7,0.776
+F-0821,High,1.0,Sparse-flow profile,31.1,4,416.9,6.75,0.664
+F-0833,High,1.0,Sparse-flow profile,170.1,13,270.0,11.73,0.318
+F-0835,High,1.0,Sparse-flow profile,203.3,16,428.6,14.91,0.741
+F-0622,High,0.9988,Burst profile,55.0,79,760.4,0.83,0.374
+F-0630,High,0.9988,Burst profile,64.8,73,800.6,1.19,0.262
+F-0645,High,0.9988,Burst profile,65.7,80,763.2,1.06,0.348
+F-0658,High,0.9988,Burst profile,30.9,61,718.4,0.65,0.27
+F-0686,High,0.9988,Burst profile,138.7,88,258.0,1.64,0.333
+F-0723,High,0.9988,Sparse-flow profile,102.6,9,654.5,10.98,0.387
+F-0725,High,0.9988,Sparse-flow profile,138.7,12,476.1,13.22,0.291
+F-0726,High,0.9988,Sparse-flow profile,93.1,17,557.4,5.48,0.343
+F-0730,High,0.9988,Sparse-flow profile,73.7,13,319.3,7.22,0.422
+F-0739,High,0.9988,Sparse-flow profile,101.6,7,388.7,14.25,0.668
+F-0744,High,0.9988,Sparse-flow profile,73.7,9,363.7,8.05,0.637
+F-0748,High,0.9988,Sparse-flow profile,55.9,9,614.7,6.15,0.635
+F-0753,High,0.9988,Sparse-flow profile,74.9,13,540.0,5.28,0.327
+F-0768,High,0.9988,Sparse-flow profile,222.8,19,444.5,10.2,0.492
+F-0788,High,0.9988,Sparse-flow profile,135.5,11,667.9,11.87,0.654
+F-0789,High,0.9988,Sparse-flow profile,94.3,10,538.8,9.48,0.338
+F-0790,High,0.9988,Sparse-flow profile,195.9,16,423.3,11.32,0.562
+F-0800,High,0.9988,Sparse-flow profile,33.1,6,592.0,5.8,0.368
+F-0802,High,0.9988,Sparse-flow profile,35.0,8,517.2,5.04,0.654
+F-0812,High,0.9988,Sparse-flow profile,124.4,15,719.9,7.93,0.584
+F-0823,High,0.9988,Sparse-flow profile,71.2,8,520.7,8.88,0.317
+F-0829,High,0.9988,Sparse-flow profile,30.0,4,496.3,6.66,0.637
+F-0834,High,0.9988,Sparse-flow profile,155.8,11,322.3,14.34,0.507
+F-0840,High,0.9988,Sparse-flow profile,42.2,9,379.4,5.23,0.404
+F-0619,High,0.9975,Burst profile,31.3,58,769.5,0.56,0.338
+F-0633,High,0.9975,Burst profile,91.4,81,524.0,1.06,0.214
+F-0743,High,0.9975,Sparse-flow profile,30.0,4,515.2,5.08,0.586
+F-0747,High,0.9975,Sparse-flow profile,105.5,11,380.9,8.91,0.632
+F-0755,High,0.9975,Sparse-flow profile,148.0,14,442.9,9.41,0.388
+F-0757,High,0.9975,Sparse-flow profile,47.5,4,538.0,11.0,0.363
+F-0765,High,0.9975,Sparse-flow profile,48.1,6,464.8,7.18,0.622
+F-0769,High,0.9975,Sparse-flow profile,80.0,8,343.9,9.14,0.518
+F-0772,High,0.9975,Sparse-flow profile,93.0,16,428.3,5.52,0.657
+F-0810,High,0.9975,Sparse-flow profile,167.7,14,453.4,11.26,0.394
+F-0814,High,0.9975,Sparse-flow profile,83.8,10,373.5,7.69,0.557
+F-0728,High,0.9962,Sparse-flow profile,72.0,6,494.3,12.03,0.656
+F-0732,High,0.9962,Sparse-flow profile,114.9,13,431.5,9.54,0.524
+F-0736,High,0.9962,Sparse-flow profile,65.6,15,386.6,4.84,0.534
+F-0741,High,0.9962,Sparse-flow profile,97.0,12,458.4,6.61,0.429
+F-0758,High,0.9962,Sparse-flow profile,58.9,12,438.9,4.44,0.46
+F-0760,High,0.9962,Sparse-flow profile,153.3,12,533.0,10.12,0.665
+F-0762,High,0.9962,Sparse-flow profile,78.1,17,592.5,5.88,0.574
+F-0774,High,0.9962,Sparse-flow profile,175.5,10,486.9,18.15,0.41
+F-0775,High,0.9962,Sparse-flow profile,165.7,13,342.4,12.7,0.465
+F-0777,High,0.9962,Sparse-flow profile,64.2,14,530.3,5.91,0.6
+F-0779,High,0.9962,Sparse-flow profile,98.3,10,574.0,12.27,0.395
+F-0780,High,0.9962,Sparse-flow profile,150.6,15,651.4,11.15,0.437
+F-0781,High,0.9962,Sparse-flow profile,33.5,7,461.9,5.82,0.438
+F-0784,High,0.9962,Sparse-flow profile,105.2,11,655.9,9.78,0.461
+F-0796,High,0.9962,Sparse-flow profile,40.6,6,590.3,7.34,0.517
+F-0797,High,0.9962,Sparse-flow profile,49.7,10,563.8,5.55,0.395
+F-0799,High,0.9962,Sparse-flow profile,128.1,9,433.3,11.45,0.502
+F-0804,High,0.9962,Sparse-flow profile,179.3,15,552.2,10.99,0.531
+F-0818,High,0.9962,Sparse-flow profile,54.4,7,578.7,7.61,0.435
+F-0827,High,0.9962,Sparse-flow profile,163.6,15,513.2,10.69,0.55
+F-0828,High,0.9962,Sparse-flow profile,100.8,18,484.6,5.37,0.664
+F-0326,High,0.995,Normal,137.8,93,400.8,1.54,0.295
+F-0679,High,0.995,Burst profile,33.5,67,686.3,0.58,0.336
+F-0697,High,0.995,Burst profile,43.8,58,714.5,0.88,0.245
+F-0700,High,0.995,Burst profile,84.2,95,666.2,1.0,0.378
+F-0733,High,0.995,Sparse-flow profile,161.4,16,453.3,11.39,0.426
+F-0737,High,0.995,Sparse-flow profile,125.4,14,443.0,9.18,0.472
+F-0745,High,0.995,Sparse-flow profile,68.6,13,622.4,5.88,0.509
+F-0764,High,0.995,Sparse-flow profile,72.2,9,498.0,8.64,0.628
+F-0771,High,0.995,Sparse-flow profile,80.5,9,416.0,9.08,0.431
+F-0773,High,0.995,Sparse-flow profile,58.9,7,423.1,8.74,0.522
+F-0793,High,0.995,Sparse-flow profile,37.3,7,470.6,6.54,0.457
+F-0806,High,0.995,Sparse-flow profile,81.1,8,473.0,8.93,0.568
+F-0817,High,0.995,Sparse-flow profile,35.6,4,483.2,8.68,0.458
+F-0820,High,0.995,Sparse-flow profile,42.3,6,453.9,6.67,0.5
+F-0825,High,0.995,Sparse-flow profile,83.0,9,466.4,7.53,0.499
+F-0832,High,0.995,Sparse-flow profile,90.7,8,423.4,12.26,0.466
+F-0839,High,0.995,Sparse-flow profile,106.2,10,417.5,10.53,0.555
+F-0724,High,0.9925,Sparse-flow profile,56.4,10,506.1,6.62,0.549
+F-0735,High,0.9925,Sparse-flow profile,104.8,12,620.0,10.2,0.488
+F-0746,High,0.9925,Sparse-flow profile,139.7,11,583.9,12.58,0.498
+F-0750,High,0.9925,Sparse-flow profile,100.7,10,462.8,12.88,0.544
+F-0751,High,0.9925,Sparse-flow profile,106.6,10,519.4,11.64,0.507
+F-0763,High,0.9925,Sparse-flow profile,78.5,13,502.5,5.81,0.543
+F-0770,High,0.9925,Sparse-flow profile,131.3,17,559.9,8.42,0.554
+F-0785,High,0.9925,Sparse-flow profile,74.5,10,429.8,7.64,0.476
+F-0787,High,0.9925,Sparse-flow profile,70.2,9,471.2,8.35,0.498
+F-0822,High,0.9925,Sparse-flow profile,98.2,6,502.6,15.72,0.609
+F-0824,High,0.9925,Sparse-flow profile,121.8,9,471.5,12.14,0.575
+F-0731,High,0.9912,Sparse-flow profile,67.7,7,494.0,8.82,0.524
+F-0754,High,0.9912,Sparse-flow profile,104.3,10,500.6,9.9,0.473
+F-0759,High,0.9912,Sparse-flow profile,135.8,11,565.6,13.22,0.465
+F-0761,High,0.9912,Sparse-flow profile,30.0,5,441.8,3.47,0.447
+F-0801,High,0.9912,Sparse-flow profile,138.8,7,495.9,19.83,0.519
+F-0807,High,0.9912,Sparse-flow profile,106.1,10,519.7,11.09,0.474
+F-0830,High,0.9912,Sparse-flow profile,30.0,7,681.9,3.79,0.43
+F-0831,High,0.9912,Sparse-flow profile,131.1,13,499.0,8.29,0.513
+F-0155,High,0.99,Normal,189.1,82,615.4,2.57,0.203
+F-0756,High,0.99,Sparse-flow profile,30.0,9,257.2,3.8,0.618
+F-0673,High,0.9888,Burst profile,45.7,63,586.8,0.85,0.239
+F-0677,High,0.9888,Burst profile,67.1,79,653.0,0.92,0.385
+F-0805,High,0.9888,Sparse-flow profile,42.0,10,511.6,3.89,0.642
+F-0688,High,0.9875,Burst profile,89.6,85,626.3,1.2,0.353
+F-0180,High,0.9862,Normal,179.9,69,762.8,2.88,0.662
+F-0564,High,0.9862,Normal,42.8,56,584.8,0.7,0.768
+F-0752,High,0.9862,Sparse-flow profile,47.4,12,477.2,3.44,0.225
+F-0618,High,0.985,Burst profile,58.7,67,730.6,1.08,0.337
+F-0783,High,0.985,Sparse-flow profile,31.7,9,477.3,3.38,0.499
+F-0635,High,0.9838,Burst profile,82.9,73,529.5,1.32,0.223
+F-0766,High,0.9838,Sparse-flow profile,50.5,14,665.2,3.42,0.516
+F-0701,High,0.9825,Burst profile,38.3,81,516.6,0.59,0.61
+F-0114,High,0.9812,Normal,205.7,72,416.9,2.44,0.234
+F-0599,High,0.9812,Normal,222.4,93,604.9,2.69,0.334
+F-0604,High,0.9775,Burst profile,35.6,67,419.6,0.64,0.34
+F-0716,High,0.9775,Burst profile,40.2,59,720.8,0.68,0.419
+F-0767,High,0.9775,Sparse-flow profile,30.0,6,401.5,2.5,0.316
+F-0004,High,0.9762,Normal,88.8,76,249.0,1.08,0.532
+F-0629,High,0.9762,Burst profile,56.3,65,745.8,0.94,0.438
+F-0666,High,0.9762,Burst profile,30.0,56,538.9,0.67,0.274
+F-0721,High,0.9762,Sparse-flow profile,30.0,11,641.8,2.5,0.594
+F-0798,High,0.9762,Sparse-flow profile,30.0,11,403.0,2.5,0.296
+F-0613,High,0.975,Burst profile,39.0,50,761.3,0.88,0.376
+F-0671,High,0.975,Burst profile,63.8,63,447.3,1.16,0.177
+F-0693,High,0.975,Burst profile,70.1,77,505.5,1.08,0.293
+F-0607,High,0.9738,Burst profile,63.3,54,799.4,1.32,0.32
+F-0684,High,0.9738,Burst profile,74.4,77,566.7,1.22,0.307
+F-0048,High,0.9712,Normal,94.0,27,467.5,3.9,0.5
+F-0092,High,0.9712,Normal,136.4,40,368.3,3.95,0.387
+F-0664,High,0.9712,Burst profile,63.6,61,706.3,1.16,0.285
+F-0709,High,0.9712,Burst profile,50.9,48,635.6,1.14,0.183
+F-0729,High,0.9712,Sparse-flow profile,30.0,4,460.7,2.89,0.427
+F-0717,High,0.97,Burst profile,131.3,79,630.6,1.73,0.309
+F-0643,High,0.9688,Burst profile,70.4,60,673.8,1.07,0.276
+F-0659,High,0.9688,Burst profile,40.7,65,571.2,0.81,0.332
+F-0689,High,0.9675,Burst profile,137.2,69,426.7,1.93,0.234
+F-0718,High,0.9675,Burst profile,41.9,52,551.1,0.93,0.234
+F-0076,High,0.9662,Normal,52.8,59,290.8,0.83,0.418
+F-0714,High,0.9662,Burst profile,35.1,59,335.3,0.63,0.4
+F-0792,High,0.9662,Sparse-flow profile,32.8,11,586.8,3.06,0.498
+F-0837,High,0.9662,Sparse-flow profile,42.7,14,418.9,3.23,0.517
+F-0663,High,0.965,Burst profile,78.7,73,478.7,1.27,0.273
+F-0813,High,0.965,Sparse-flow profile,31.1,10,580.3,3.3,0.403
+F-0290,High,0.9638,Normal,145.0,58,894.4,2.71,0.372
+F-0638,High,0.9638,Burst profile,47.8,62,545.4,0.86,0.28
+F-0647,High,0.9638,Burst profile,50.7,50,657.1,1.0,0.252
+F-0650,High,0.9638,Burst profile,48.8,53,489.4,1.08,0.21
+F-0685,High,0.9638,Burst profile,54.8,66,517.4,0.9,0.273
+F-0705,High,0.9638,Burst profile,64.2,56,614.3,1.17,0.193
+F-0727,High,0.9638,Sparse-flow profile,30.8,11,416.5,2.5,0.449
+F-0610,High,0.9625,Burst profile,43.6,62,424.9,0.93,0.307
+F-0656,High,0.9625,Burst profile,66.1,73,329.5,0.98,0.624
+F-0690,High,0.9625,Burst profile,67.9,76,642.0,0.95,0.461
+F-0662,Medium,0.9612,Burst profile,73.2,70,256.9,1.04,0.502
+F-0631,Medium,0.96,Burst profile,86.8,77,602.6,1.13,0.382
+F-0606,Medium,0.9588,Burst profile,50.6,52,517.8,1.18,0.207
+F-0675,Medium,0.9588,Burst profile,51.9,57,369.5,0.98,0.295
+F-0683,Medium,0.9588,Burst profile,80.3,74,580.4,1.12,0.337
+F-0691,Medium,0.9575,Burst profile,32.6,56,540.8,0.77,0.308
+F-0080,Medium,0.9562,Normal,85.1,69,642.3,1.25,0.322
+F-0819,Medium,0.9562,Sparse-flow profile,35.0,12,263.3,2.81,0.532
+F-0036,Medium,0.955,Normal,167.1,73,343.9,2.48,0.325
+F-0624,Medium,0.9538,Burst profile,68.3,70,595.7,1.08,0.298
+F-0128,Medium,0.9512,Normal,68.2,53,566.3,1.38,0.782
+F-0782,Medium,0.95,Sparse-flow profile,30.0,12,622.9,2.5,0.542
+F-0344,Medium,0.9488,Normal,80.6,58,226.9,1.36,0.414
+F-0396,Medium,0.9488,Normal,147.1,77,424.3,1.88,0.328
+F-0611,Medium,0.9488,Burst profile,92.0,81,590.5,1.33,0.396
+F-0013,Medium,0.9475,Normal,165.9,73,439.8,2.1,0.293
+F-0655,Medium,0.9462,Burst profile,66.2,70,656.9,1.01,0.39
+F-0706,Medium,0.9462,Burst profile,94.0,62,506.9,1.71,0.18
+F-0240,Medium,0.945,Normal,96.8,64,641.3,1.31,0.299
+F-0617,Medium,0.945,Burst profile,50.9,57,496.2,0.88,0.293
+F-0342,Medium,0.9425,Normal,156.3,46,683.9,3.31,0.636
+F-0217,Medium,0.94,Normal,74.6,25,415.9,3.01,0.329
+F-0261,Medium,0.94,Normal,48.9,64,621.3,0.97,0.37
+F-0385,Medium,0.9388,Normal,91.5,57,320.1,1.57,0.289
+F-0657,Medium,0.9388,Burst profile,69.4,55,547.6,1.46,0.17
+F-0838,Medium,0.9375,Sparse-flow profile,30.0,8,518.6,2.5,0.513
+F-0605,Medium,0.9362,Burst profile,85.8,59,808.4,1.66,0.366
+F-0602,Medium,0.935,Burst profile,56.0,61,474.3,0.92,0.322
+F-0426,Medium,0.9338,Normal,165.8,61,256.0,2.64,0.418
+F-0026,Medium,0.9325,Normal,80.8,63,566.7,1.33,0.742
+F-0151,Medium,0.9325,Normal,136.7,73,697.4,1.73,0.372
+F-0365,Medium,0.9312,Normal,213.8,59,371.9,3.89,0.414
+F-0582,Medium,0.9312,Normal,158.9,47,344.0,3.49,0.392
+F-0636,Medium,0.9312,Burst profile,67.3,65,579.3,1.08,0.313
+F-0654,Medium,0.9312,Burst profile,96.6,84,525.8,1.29,0.463
+F-0676,Medium,0.93,Burst profile,72.0,65,572.5,1.19,0.29
+F-0639,Medium,0.9275,Burst profile,54.5,66,569.1,0.87,0.369
+F-0681,Medium,0.9275,Burst profile,65.5,58,596.4,1.46,0.264
+F-0742,Medium,0.9275,Sparse-flow profile,30.0,12,544.4,2.72,0.652
+F-0669,Medium,0.9262,Burst profile,87.0,63,720.9,1.43,0.348

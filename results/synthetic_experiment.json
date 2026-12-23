@@ -1,0 +1,88 @@
+{
+  "seed": 42,
+  "splits": {
+    "training": 1500,
+    "calibration": 400,
+    "test_total": 840,
+    "test_normal": 600,
+    "test_burst": 120,
+    "test_sparse": 120,
+    "test_shifted": 240
+  },
+  "thresholds": {
+    "hybrid_alert": 0.9238,
+    "hybrid_high": 0.9614,
+    "iso_alert": 0.9501,
+    "svm_alert": 0.9501,
+    "ae_alert": 0.9501
+  },
+  "hybrid_metrics": {
+    "test_flows": 840,
+    "normal_flows": 600,
+    "shifted_flows": 240,
+    "total_alerts": 202,
+    "high_alerts": 162,
+    "medium_alerts": 40,
+    "precision_pct": 86.6,
+    "recall_pct": 72.9,
+    "f1_pct": 79.2,
+    "average_precision_pct": 88.5,
+    "roc_auc": 0.931,
+    "fpr_pct": 4.5,
+    "confusion_matrix": {
+      "tn": 573,
+      "fp": 27,
+      "fn": 65,
+      "tp": 175
+    },
+    "burst_recall_pct": 51.7,
+    "sparse_recall_pct": 94.2
+  },
+  "model_comparison": [
+    {
+      "Model": "Isolation Forest",
+      "Alert threshold": 0.95,
+      "Precision": 87.4,
+      "Recall": 63.3,
+      "F1": 73.4,
+      "False positives": 22,
+      "ROC AUC": 0.913,
+      "Average precision": 83.4,
+      "Calibration alerts": 20
+    },
+    {
+      "Model": "One-Class SVM",
+      "Alert threshold": 0.95,
+      "Precision": 89.7,
+      "Recall": 69.2,
+      "F1": 78.1,
+      "False positives": 19,
+      "ROC AUC": 0.927,
+      "Average precision": 88.4,
+      "Calibration alerts": 20
+    },
+    {
+      "Model": "Autoencoder",
+      "Alert threshold": 0.95,
+      "Precision": 80.6,
+      "Recall": 72.9,
+      "F1": 76.6,
+      "False positives": 42,
+      "ROC AUC": 0.919,
+      "Average precision": 86.3,
+      "Calibration alerts": 20
+    },
+    {
+      "Model": "Hybrid",
+      "Alert threshold": 0.924,
+      "Precision": 86.6,
+      "Recall": 72.9,
+      "F1": 79.2,
+      "False positives": 27,
+      "ROC AUC": 0.931,
+      "Average precision": 88.5,
+      "Calibration alerts": 19
+    }
+  ],
+  "ae_n_iter": 240
+}

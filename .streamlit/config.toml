@@ -2,4 +2,14 @@
 gatherUsageStats = false
 
 [server]
-maxUploadSize = 500
+maxUploadSize = 256
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+backgroundColor = "#08101a"
+secondaryBackgroundColor = "#0a131f"
+primaryColor = "#34d399"
+textColor = "#e2e8f0"
