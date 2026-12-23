@@ -1,0 +1,17 @@
+# Raw and large intermediate datasets (too large for Git / not needed at dashboard runtime)
+dataset/
+processed_data/
+results/X_train.csv
+results/X_test.csv
+results/X_test_raw.csv
+results/y_train.csv
+results/y_test.csv
+
+# Python / OS caches
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
+.venv/
+venv/

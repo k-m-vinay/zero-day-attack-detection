@@ -1,0 +1,140 @@
+"""
+app.py — Interactive Zero-Day Attack Detection Dashboard (Streamlit)
+Run with: streamlit run dashboard/app.py
+"""
+
+import os
+import sys
+import json
+import joblib
+import numpy as np
+import pandas as pd
+import streamlit as st
+import plotly.express as px
+import plotly.graph_objects as go
+
+# Allow importing from src/
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+from detect import ZeroDayDetector
+
+RESULTS_DIR = os.path.join(os.path.dirname(__file__), "..", "results")
+MODELS_DIR  = os.path.join(os.path.dirname(__file__), "..", "models")
+
+# ── Page config ─────────────────────────────────────────────────────────────
+st.set_page_config(
+    page_title="Zero-Day Attack Detection",
+    page_icon="🛡️",
+    layout="wide",
+)
+
+st.title("🛡️ Zero-Day Attack Detection Dashboard")
+st.markdown("**CICIDS 2017 · ML-powered network intrusion & anomaly detection**")
+st.divider()
+
+# ── Sidebar ──────────────────────────────────────────────────────────────────
+with st.sidebar:
+    st.header("⚙️ Settings")
+    classifier = st.selectbox(
+        "Classifier", ["random_forest.pkl", "xgboost.pkl", "lightgbm.pkl"]
+    )
+    ae_threshold   = st.slider("AE Reconstruction Threshold", 0.001, 0.5, 0.05, 0.001)
+    conf_threshold = st.slider("Confidence Threshold",        0.1,   1.0, 0.70, 0.01)
+    n_samples      = st.number_input("Samples to Analyse", 100, 10000, 1000, 100)
+
+# ── Load evaluation summary ──────────────────────────────────────────────────
+summary_path = os.path.join(RESULTS_DIR, "evaluation_summary.json")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.subheader("📊 Model Evaluation Summary")
+    if os.path.exists(summary_path):
+        with open(summary_path) as f:
+            summary = json.load(f)
+        rows = [
+            {"Model": s["model"], "Accuracy": s.get("accuracy", "—"), "F1 (weighted)": s.get("f1_weighted", "—")}
+            for s in summary if "accuracy" in s
+        ]
+        st.dataframe(pd.DataFrame(rows), use_container_width=True)
+    else:
+        st.info("Run `src/evaluate.py` first to generate evaluation_summary.json")
+
+with col2:
+    st.subheader("🔍 Confusion Matrix Image")
+    cm_path = os.path.join(RESULTS_DIR, f"{classifier.replace('.pkl','').replace(' ','_')}_cm.png")
+    if os.path.exists(cm_path):
+        st.image(cm_path, use_column_width=True)
+    else:
+        st.info("No confusion matrix found — run evaluation first.")
+
+st.divider()
+
+# ── Live Detection ───────────────────────────────────────────────────────────
+st.subheader("🚨 Live Detection")
+
+test_csv = os.path.join(RESULTS_DIR, "X_test.csv")
+if not os.path.exists(test_csv):
+    st.warning("Preprocessed test data not found. Run `src/preprocess.py` first.")
+    st.stop()
+
+@st.cache_data(show_spinner="Loading test data …")
+def load_test_data():
+    return pd.read_csv(test_csv)
+
+X_test = load_test_data()
+sample = X_test.sample(min(n_samples, len(X_test)), random_state=42)
+
+if st.button("▶ Run Detection"):
+    with st.spinner("Running detector …"):
+        try:
+            detector = ZeroDayDetector(
+                classifier_name=classifier,
+                ae_threshold=ae_threshold,
+                conf_threshold=conf_threshold,
+            )
+            results = detector.predict(sample)
+        except Exception as e:
+            st.error(f"Detection failed: {e}")
+            st.stop()
+
+    # Metrics
+    total      = len(results)
+    zero_days  = results["is_zero_day"].sum()
+    normal     = total - zero_days
+
+    m1, m2, m3 = st.columns(3)
+    m1.metric("Total Samples",       total)
+    m2.metric("🚨 Zero-Day Detected", zero_days)
+    m3.metric("✅ Normal",            normal)
+
+    # Pie chart
+    fig_pie = px.pie(
+        values=[normal, zero_days],
+        names=["Normal", "Zero-Day"],
+        color_discrete_sequence=["#2ecc71", "#e74c3c"],
+        title="Detection Distribution",
+    )
+    st.plotly_chart(fig_pie, use_container_width=True)
+
+    # Scatter: confidence vs AE error
+    results["status"] = results["is_zero_day"].map({True: "Zero-Day", False: "Normal"})
+    fig_scatter = px.scatter(
+        results, x="confidence", y="ae_recon_error",
+        color="status",
+        color_discrete_map={"Normal": "#2ecc71", "Zero-Day": "#e74c3c"},
+        title="Confidence vs Reconstruction Error",
+        labels={"confidence": "Classifier Confidence", "ae_recon_error": "AE Reconstruction Error"},
+    )
+    st.plotly_chart(fig_scatter, use_container_width=True)
+
+    # Data table
+    st.subheader("🗂️ Detection Results")
+    st.dataframe(results, use_container_width=True)
+
+    # Download
+    csv = results.to_csv(index=False).encode()
+    st.download_button("⬇ Download Results CSV", csv, "detection_results.csv", "text/csv")
+
+st.divider()
+st.caption("Zero-Day Attack Detection · CICIDS 2017 · Built with Streamlit & Plotly")
+

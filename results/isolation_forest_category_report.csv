@@ -1,0 +1,15 @@
+Attack Category,Total Samples,Detected,Missed,Detection Rate (%)
+Bot,1953,8,1945,0.41
+DDoS,128016,1030,126986,0.8
+DoS GoldenEye,10286,0,10286,0.0
+DoS Hulk,172840,37684,135156,21.8
+DoS Slowhttptest,5228,6,5222,0.11
+DoS slowloris,5384,377,5007,7.0
+FTP-Patator,5933,0,5933,0.0
+Heartbleed,11,11,0,100.0
+Infiltration,36,12,24,33.33
+PortScan,90818,0,90818,0.0
+SSH-Patator,3219,0,3219,0.0
+Web Attack � Brute Force,1470,0,1470,0.0
+Web Attack � Sql Injection,21,0,21,0.0
+Web Attack � XSS,652,0,652,0.0
