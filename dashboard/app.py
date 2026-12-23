@@ -7,6 +7,7 @@ Overview, Dataset, Models, Alerts, and Evaluation.
 from __future__ import annotations
 
 import html
+import importlib
 import os
 import sys
 
@@ -20,11 +21,12 @@ RESULTS_DIR = os.path.join(BASE_DIR, "results")
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from synthetic_pipeline import (  # noqa: E402
-    FEATURE_LABELS,
-    load_or_build_bundle,
-    score_uploaded_csv,
-)
+import synthetic_pipeline  # noqa: E402
+
+importlib.reload(synthetic_pipeline)
+FEATURE_LABELS = synthetic_pipeline.FEATURE_LABELS
+load_or_build_bundle = synthetic_pipeline.load_or_build_bundle
+score_uploaded_csv = synthetic_pipeline.score_uploaded_csv
 
 st.set_page_config(
     page_title="Zero-Day Attack Detection",
@@ -37,7 +39,7 @@ NAV_PAGES = ["Overview", "Dataset", "Models", "Alerts", "Evaluation"]
 
 
 @st.cache_resource
-def get_pipeline_artifacts():
+def get_pipeline_artifacts(cache_version: str = "v2"):
     return load_or_build_bundle()
 
 
@@ -785,7 +787,7 @@ def main() -> None:
                 st.session_state["active_page"] = page
                 st.rerun()
 
-    bundle, experiment, alerts_df = get_pipeline_artifacts()
+    bundle, experiment, alerts_df = get_pipeline_artifacts("v2")
     page = st.session_state["active_page"]
 
     if page == "Overview":
